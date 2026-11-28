@@ -1,0 +1,71 @@
+# Dependencies
+node_modules/
+
+# Environment files
+.env
+.dev.vars
+.dev.vars.local
+
+# Database files
+database/
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs
+*.log
+verse.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Build outputs
+dist/
+build/
+*.tsbuildinfo
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Wrangler
+.wrangler/
+dist/
+
+# Test coverage
+coverage/
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+
+# RecVerse specific
+verse.log
+performance-report.json
+performance2.js
+start_optimized.bat
+start_perf.bat
+
+# Test files
+test_*.js
+test_*.cjs
+test_*.mjs
+check_*.js
+check_*.cjs
+check_*.mjs
+
+# Backup
+*.backup
+*.bak
+
+# Local development
+.dev.vars
+.env.local
