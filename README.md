@@ -397,7 +397,10 @@ MIT License - see LICENSE file for details.
 
 ## Credits
 
-Based on the RecFlare reference implementation by djdevin and the RecFlare team.
-Original RecFlare: https://github.com/recflare/recflare
+This server is a full port of the [RecFlare](https://github.com/recflare/server) reference implementation — a Rec Room private server built on Cloudflare Workers.
 
-RecVerse is a clean-room reimplementation for Cloudflare Workers with Express.js.
+RecFlare reference: https://github.com/recflare/server
+
+Special thanks to **[@djdevin](https://github.com/djdevin)** for the RecFlare reference implementation that served as the behavioral and endpoint contract for this port.
+
+RecVerse is a clean-room reimplementation of RecFlare's API surface in Express.js + JavaScript (ES Modules), Cloudflare Workers compatible via `httpServerHandler`, with Layerbase PostgreSQL via Hyperdrive.
