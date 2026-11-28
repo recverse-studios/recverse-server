@@ -1,6 +1,6 @@
 # RecVerse Server
 
-A complete Rec Room private server implementation rebuilt from scratch for Cloudflare Workers, using Express.js and Layerbase PostgreSQL (via Hyperdrive).
+A Rec Room private server rebuilt for Cloudflare Workers using Express.js, reverse-engineered from the February 2023 game client files. RecFlare serves as a reference for API endpoint shapes and behavior.
 
 ## Features
 
@@ -8,7 +8,7 @@ A complete Rec Room private server implementation rebuilt from scratch for Cloud
 - **Cloudflare Workers** compatible via official Express integration
 - **Layerbase PostgreSQL** via Hyperdrive for persistent storage
 - **JavaScript ES Modules** throughout
-- **Complete RecFlare API compatibility** - all endpoints preserved
+- **RecFlare endpoint reference** - API shapes/mirrors RecFlare behavior where applicable
 - **WebSocket/SignalR** support for real-time notifications
 - **Photon integration** for matchmaking and room networking
 - **Full authentication system** with OAuth2, device auth, and Discord login
@@ -397,10 +397,10 @@ MIT License - see LICENSE file for details.
 
 ## Credits
 
-This server is a full port of the [RecFlare](https://github.com/recflare/server) reference implementation — a Rec Room private server built on Cloudflare Workers.
+This server is **reverse-engineered from the February 2023 Rec Room game client files**. The [RecFlare](https://github.com/recflare/server) reference implementation is used as a guide for API endpoint shapes and response behavior — it is not the base of this codebase.
 
 RecFlare reference: https://github.com/recflare/server
 
-Special thanks to **[@djdevin](https://github.com/djdevin)** for the RecFlare reference implementation that served as the behavioral and endpoint contract for this port.
+Special thanks to **[@djdevin](https://github.com/djdevin)** for the RecFlare reference implementation.
 
-RecVerse is a clean-room reimplementation of RecFlare's API surface in Express.js + JavaScript (ES Modules), Cloudflare Workers compatible via `httpServerHandler`, with Layerbase PostgreSQL via Hyperdrive.
+RecVerse is a clean-room reimplementation in Express.js + JavaScript (ES Modules), Cloudflare Workers compatible via `httpServerHandler`, with Layerbase PostgreSQL via Hyperdrive.
